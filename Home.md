@@ -6,4 +6,4 @@ Information on use is available on:
 
 [Using URL Downloader with Data.js...](https://github.com/Captain-ALM/KerboodleBookRipper/wiki/Using-Data.js-for-finding-download-URLs)
 
-[Original Author Tutorial](https://imgur.com/a/5n3ZgWw)
+[Original Author Tutorial...](https://imgur.com/a/5n3ZgWw)
